@@ -1,48 +1,96 @@
-VULNXSEC
+⚡ VULNXSEC | Cybersecurity & Digital Innovation
 
-Cybersecurity • Ethical Hacking • OSINT • Digital Innovation
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=VULNXSEC+%7C+Cybersecurity;Ethical+Hacking+%7C+OSINT;Linux+%7C+Python+%7C+Network+Security;Exploring.+Researching.+Building." alt="VULNXSEC typing animation" />Exploring Technology. Understanding Security. Building a Safer Digital World.
 
-Founded by Kennedy Peter Buruna
+""GitHub" (https://img.shields.io/badge/GitHub-VULNXSEC-181717?style=for-the-badge&logo=github)" (https://github.com/vulnXsec)
+""Cybersecurity" (https://img.shields.io/badge/Focus-Cybersecurity-00ff9c?style=for-the-badge&logo=kalilinux&logoColor=black)" (#)
+""OSINT" (https://img.shields.io/badge/Research-OSINT-blue?style=for-the-badge)" (#)
 
-«Exploring technology. Understanding security. Building a safer digital world.»
+</div>---
 
-About VULNXSEC
-
-VULNXSEC is a cybersecurity-focused initiative founded by Kennedy Peter Buruna, dedicated to cybersecurity education, ethical security research, practical laboratories, and digital innovation.
-
-Founder
+👨‍💻 About the Founder
 
 Kennedy Peter Buruna
-Founder of VULNXSEC | Cybersecurity Enthusiast
+Founder of VULNXSEC | Cybersecurity Enthusiast | Digital Innovator
 
-My interests include:
+VULNXSEC is a cybersecurity-focused initiative dedicated to exploring digital security, ethical hacking, open-source intelligence, security research, practical laboratories, and technology innovation.
 
-- Cybersecurity and Ethical Hacking
-- Open Source Intelligence (OSINT)
-- Linux and Kali Linux
-- Python and C++
-- Network Security
-- Web Development
-- Digital Security Research
+My goal is to develop practical cybersecurity knowledge, build useful security tools, explore emerging technologies, and contribute to a safer digital environment.
 
-Technologies & Tools
+🎯 Areas of Interest
 
-- Operating Systems: Linux, Kali Linux, Windows
-- Programming: Python, C++
-- Security: Nmap, Wireshark, Burp Suite
-- Development: HTML, CSS, JavaScript, Git
+- 🔐 Cybersecurity & Ethical Hacking
+- 🕵️ Open Source Intelligence (OSINT)
+- 🐉 Linux & Kali Linux
+- 🌐 Network Security & Analysis
+- 🐍 Python Programming
+- 💻 C++ Programming
+- 🛡️ Web Application Security
+- 🔎 Digital Security Research
+- ⚙️ Automation & Digital Innovation
 
-Projects
+🧰 Technologies & Tools
 
-Explore this repository for cybersecurity labs, educational experiments, development projects, and technical research.
+<p align="center">
+<img src="https://skillicons.dev/icons?i=linux,kali,python,cpp,bash,html,css,js,git,github,vscode" />
+</p>🧪 Cybersecurity Research & Labs
 
-Connect With Me
+My learning and development interests include:
 
-- Website: https://vulnxsec.netlify.app
-- GitHub: https://github.com/vulnxsec-labs
-- Email: sturbonhacker@gmail.com
-- WhatsApp: +255704007874
+- Network security analysis and monitoring.
+- OSINT research and digital footprint analysis.
+- Web security testing in authorized environments.
+- Linux administration and command-line tools.
+- Python-based cybersecurity automation.
+- Practical cybersecurity laboratory development.
+
+🚀 Projects
+
+Explore my GitHub repositories for cybersecurity experiments, programming projects, research, and digital tools.
+
+Project direction:
+
+- VULNXSEC Digest Lab
+- Network Security Learning Labs
+- OSINT Research Tools
+- Cybersecurity Automation Projects
+- Web Development & Digital Innovation
+
+💻 VULNXSEC Terminal
+
+┌──(vulnxsec㉿cyberlab)-[~]
+└─$ whoami
+
+Kennedy Peter Buruna
+
+└─$ cat mission.txt
+
+Explore Technology
+Understand Security
+Build Digital Solutions
+Promote Responsible Cybersecurity
+
+└─$ echo "Welcome to VULNXSEC"
+
+ACCESS GRANTED
+
+📊 GitHub Statistics
+
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=vulnXsec&show_icons=true&theme=chartreuse-dark&hide_border=true" width="95%" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vulnXsec&layout=compact&theme=chartreuse-dark&hide_border=true" width="95%" /><img src="https://streak-stats.demolab.com?user=vulnXsec&theme=chartreuse-dark&hide_border=true" width="95%" /></div>🌍 Our Mission
+
+To explore cybersecurity, encourage responsible security research, develop practical digital solutions, and promote awareness of online security.
+
+🤝 Connect With VULNXSEC
+
+- GitHub: https://github.com/vulnXsec
+- Portfolio: https://vulnxsec.netlify.app
 
 ---
 
-VULNXSEC — Together We Can Change the World of Cybersecurity.
+<div align="center">VULNXSEC
+
+Explore • Research • Secure • Innovate
+
+Building a Safer Digital World. 🔐
+
+</div>

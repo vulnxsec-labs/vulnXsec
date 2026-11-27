@@ -1,96 +1,84 @@
-⚡ VULNXSEC | Cybersecurity & Digital Innovation
+⬢ VULNXSEC
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=1000&color=00FF9C&center=true&vCenter=true&width=650&lines=VULNXSEC+%7C+Cybersecurity;Ethical+Hacking+%7C+OSINT;Linux+%7C+Python+%7C+Network+Security;Exploring.+Researching.+Building." alt="VULNXSEC typing animation" />Exploring Technology. Understanding Security. Building a Safer Digital World.
-
-""GitHub" (https://img.shields.io/badge/GitHub-VULNXSEC-181717?style=for-the-badge&logo=github)" (https://github.com/vulnXsec)
-""Cybersecurity" (https://img.shields.io/badge/Focus-Cybersecurity-00ff9c?style=for-the-badge&logo=kalilinux&logoColor=black)" (#)
-""OSINT" (https://img.shields.io/badge/Research-OSINT-blue?style=for-the-badge)" (#)
-
-</div>---
-
-👨‍💻 About the Founder
-
-Kennedy Peter Buruna
-Founder of VULNXSEC | Cybersecurity Enthusiast | Digital Innovator
-
-VULNXSEC is a cybersecurity-focused initiative dedicated to exploring digital security, ethical hacking, open-source intelligence, security research, practical laboratories, and technology innovation.
-
-My goal is to develop practical cybersecurity knowledge, build useful security tools, explore emerging technologies, and contribute to a safer digital environment.
-
-🎯 Areas of Interest
-
-- 🔐 Cybersecurity & Ethical Hacking
-- 🕵️ Open Source Intelligence (OSINT)
-- 🐉 Linux & Kali Linux
-- 🌐 Network Security & Analysis
-- 🐍 Python Programming
-- 💻 C++ Programming
-- 🛡️ Web Application Security
-- 🔎 Digital Security Research
-- ⚙️ Automation & Digital Innovation
-
-🧰 Technologies & Tools
+CYBERSECURITY • RESEARCH • DIGITAL INNOVATION
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=linux,kali,python,cpp,bash,html,css,js,git,github,vscode" />
-</p>🧪 Cybersecurity Research & Labs
+  <img src="https://img.shields.io/badge/FOUNDER-KENNEDY%20PETER%20BURUNA-00FF88?style=for-the-badge&labelColor=080B10" />
+  <img src="https://img.shields.io/badge/STATUS-ACTIVE-00FF88?style=for-the-badge&labelColor=080B10" />
+</p><p align="center">
+  <b>Think Secure. Explore Deeply. Build Fearlessly.</b>
+</p>---
 
-My learning and development interests include:
+"01 // ABOUT VULNXSEC"
 
-- Network security analysis and monitoring.
-- OSINT research and digital footprint analysis.
-- Web security testing in authorized environments.
-- Linux administration and command-line tools.
-- Python-based cybersecurity automation.
-- Practical cybersecurity laboratory development.
+VULNXSEC is a cybersecurity-focused initiative founded by Kennedy Peter Buruna, dedicated to exploring digital security, ethical hacking, OSINT, security research, and technology development.
 
-🚀 Projects
+Our goal is to promote responsible cybersecurity practices, practical learning, and innovative digital solutions.
 
-Explore my GitHub repositories for cybersecurity experiments, programming projects, research, and digital tools.
-
-Project direction:
-
-- VULNXSEC Digest Lab
-- Network Security Learning Labs
-- OSINT Research Tools
-- Cybersecurity Automation Projects
-- Web Development & Digital Innovation
-
-💻 VULNXSEC Terminal
-
-┌──(vulnxsec㉿cyberlab)-[~]
-└─$ whoami
+"02 // FOUNDER PROFILE"
 
 Kennedy Peter Buruna
+Founder of VULNXSEC | Cybersecurity Enthusiast
 
-└─$ cat mission.txt
+I am passionate about cybersecurity, programming, Linux environments, digital investigations, and developing practical technology projects.
 
-Explore Technology
-Understand Security
-Build Digital Solutions
-Promote Responsible Cybersecurity
+My focus is on continuous learning, hands-on experimentation, and responsible security research.
 
-└─$ echo "Welcome to VULNXSEC"
+"03 // TECHNICAL INTERESTS"
 
-ACCESS GRANTED
+Domain| Focus
+Cybersecurity| Security Research
+Ethical Hacking| Authorized Security Testing
+OSINT| Open Source Intelligence
+Linux| Kali Linux & Command Line
+Programming| Python & C++
+Networking| Network Security
+Development| Web Technologies
 
-📊 GitHub Statistics
+"04 // TECHNOLOGY STACK"
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=vulnXsec&show_icons=true&theme=chartreuse-dark&hide_border=true" width="95%" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vulnXsec&layout=compact&theme=chartreuse-dark&hide_border=true" width="95%" /><img src="https://streak-stats.demolab.com?user=vulnXsec&theme=chartreuse-dark&hide_border=true" width="95%" /></div>🌍 Our Mission
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+</p>"05 // PROJECTS & LABS"
 
-To explore cybersecurity, encourage responsible security research, develop practical digital solutions, and promote awareness of online security.
+Explore this GitHub profile for:
 
-🤝 Connect With VULNXSEC
+- Cybersecurity educational laboratories
+- Python development projects
+- Linux and networking experiments
+- OSINT learning resources
+- Web development projects
+- Digital security research
 
-- GitHub: https://github.com/vulnXsec
-- Portfolio: https://vulnxsec.netlify.app
+"06 // OFFICIAL CONTACT"
+
+<p>
+  <a href="https://vulnxsec.netlify.app">
+    <img src="https://img.shields.io/badge/OFFICIAL_WEBSITE-VULNXSEC-00FF88?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://github.com/vulnxsec-labs">
+    <img src="https://img.shields.io/badge/GITHUB-VULNXSEC--LABS-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:sturbonhacker@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT- D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://wa.me/255704007874">
+    <img src="https://img.shields.io/badge/WHATSAPP-CHAT-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+  </a>
+</p>Email: sturbonhacker@gmail.com
+WhatsApp: +255 704 007 874
+Website: https://vulnxsec.netlify.app
 
 ---
 
-<div align="center">VULNXSEC
-
-Explore • Research • Secure • Innovate
-
-Building a Safer Digital World. 🔐
-
-</div>
+<p align="center">
+  <b>VULNXSEC</b><br/>
+  <i>Together We Can Change the World of Cybersecurity.</i><br/>
+  © Kennedy Peter Buruna
+</p>
